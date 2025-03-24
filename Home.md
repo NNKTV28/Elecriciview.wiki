@@ -107,7 +107,7 @@ Example JSON structure:
 
 ### 🚀 Building from Source
 ```bash
-git clone https://github.com/yourusername/elecriciview.git
+git clone https://github.com/NNKTV28/elecriciview.git
 ```
 1. Open the project in **Android Studio**.
 2. Build the project:
